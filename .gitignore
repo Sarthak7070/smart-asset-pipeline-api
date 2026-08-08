@@ -1,0 +1,20 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment secrets
+.env
+
+# Poetry & Virtual Environments
+.venv/
+venv/
+
+# PyCharm / IDE files
+.idea/
+.vscode/
+
+# Database files
+*.db
+*.sqlite3
