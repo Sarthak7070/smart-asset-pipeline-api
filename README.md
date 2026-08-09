@@ -1,4 +1,4 @@
-# 🚀 Smart Asset & Data Processing Pipeline API
+# Smart Asset & Data Processing Pipeline API
 
 An asynchronous RESTful API engineered for high-throughput CSV data ingestion, non-blocking background ETL (Extract, Transform, Load) processing, dynamic job state auditing, and role-based data isolation.
 
@@ -6,7 +6,7 @@ Built with **FastAPI**, **Async SQLAlchemy 2.0**, **PostgreSQL**, **Alembic**, a
 
 ---
 
-## 🏗️ Architecture & System Design
+## Architecture & System Design
 
 The application is structured to prevent long-running tasks from blocking HTTP request threads. Large file uploads are validated immediately and handed off to background processing workers, returning an instant **`202 Accepted`** response to the client.
 
